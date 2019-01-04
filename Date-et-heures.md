@@ -55,4 +55,6 @@ LocalDate jourMatch;
 jourMatch=LocalDate.of(2014,7,13);
 LocalTime heureMatch;
 heureMatch=LocalTime.of(21,00);
+LocalDateTime fin;
+fin=jourMatch.atTime(heureMatch);
 ```

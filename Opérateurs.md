@@ -32,3 +32,14 @@ System.out.println(++i);
 ```
 Affiche 4 car l’incrémentation est exécutée avant l’utilisation de la variable par l’instruction
 println.
+
+Si la variable n’est pas utilisée dans une expression, les deux versions conduisent au
+même résultat.
+La ligne de code suivante :
+```JAVA
+i++;
+```
+est équivalente à la ligne de code :
+```JAVA
+++i;
+```

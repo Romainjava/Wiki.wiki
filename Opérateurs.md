@@ -1,27 +1,23 @@
-Les opérateurs sont des mots clés du langage permettant l’exécution d’opérations sur le
-contenu de certains éléments, en général des variables, des constantes, des valeurs
+Les opérateurs sont des mots clés du langage permettant l’exécution d’opérations sur le contenu de certains éléments, en général des variables, des constantes, des valeurs
 littérales, ou des retours de fonctions. 
 
-La combinaison d’un ou de plusieurs opérateurs et
-d’éléments sur lesquels les opérateurs vont s’appuyer se nomme une expression. 
-
+La combinaison d’un ou de plusieurs opérateurs et d’éléments sur lesquels les opérateurs vont s’appuyer se nomme une expression. 
 Ces expressions sont évaluées au moment de l’exécution en fonction des opérateurs et des
 valeurs qui sont associées.
+
 Deux types d’opérateurs sont disponibles :
 
 • Les opérateurs unaires qui ne travaillent que sur un seul opérande.
+
 • Les opérateurs binaires qui nécessitent deux opérandes.
 
 Les opérateurs unaires peuvent être utilisés avec la notation préfixée, dans ce cas
 l’opérateur est placé avant l’opérande, et la notation postfixée avec dans ce cas
 l’opérateur placé après l’opérande.
 
- La position de l’opérateur détermine le moment où
-celui-ci est appliqué sur la variable. Si l’opérateur est préfixé il s’applique sur l’opérande
-avant que celui-ci ne soit utilisé dans l’expression. 
-Avec la notation postfixée l’opérateur
-n’est appliqué sur la variable qu’après utilisation de celle-ci dans l’expression. Cette
-distinction peut avoir une influence sur le résultat d’une expression.
+La position de l’opérateur détermine le moment où celui-ci est appliqué sur la variable. Si l’opérateur est préfixé il s’applique sur l’opérande avant que celui-ci ne soit utilisé dans l’expression. 
+Avec la notation postfixée l’opérateur n’est appliqué sur la variable qu’après utilisation de celle-ci dans l’expression. Cettedistinction peut avoir une influence sur le résultat d’une expression.
+
 ```JAVA
 int i;
 i=3;

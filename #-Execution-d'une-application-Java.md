@@ -1,4 +1,4 @@
-# Execution d'une application Java
+
 ## 1. Squelette d’une application
 
  Une application est composée au minimum d’un fichier .class qui doit lui-même contenir au minimum le point d’entrée de l’application, la méthode main().

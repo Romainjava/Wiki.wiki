@@ -123,3 +123,32 @@ Si ce n’est pas le cas l’exécution se poursuivra par le bloc de code suivan
 qu’une instruction break soit rencontrée ou jusqu’à la fin de la structure switch. Cette
 solution peut être utilisée pour pouvoir exécuter un même bloc de code pour différentes
 valeurs testées.
+
+La valeur à tester peut être **contenue dans une variable** mais elle peut également être **le**
+**résultat d’un calcul.** Dans ce cas, **le calcul n’est effectué qu’une seule fois au début du**
+**switch.** Le type de la valeur testée peut être numérique entière, caractère, chaîne de
+caractères ou énumération. **Il faut bien sûr que le type de la variable testée corresponde**
+**au type des valeurs dans les différents case.**
+
+Si l’expression est de type chaîne de caractères, **la méthode equals** est utilisée pour
+vérifier l’égalité avec les valeurs des différents case. **La comparaison fait donc une**
+**distinction entre minuscules et majuscules.**
+```JAVA
+BufferedReader br;
+br=new BufferedReader(new InputStreamReader(System.in));
+String reponse="";
+reponse=br.readLine();
+switch (reponse)
+{
+case "oui":
+case "OUI":
+System.out.println("réponse positive");
+break;
+case "non":
+case "NON":
+System.out.println("réponse négative");
+break;
+default:
+System.out.println("mauvaise réponse");
+}
+```

@@ -5,7 +5,7 @@ La combinaison d’un ou de plusieurs opérateurs et d’éléments sur lesquels
 Ces expressions sont évaluées au moment de l’exécution en fonction des opérateurs et des
 valeurs qui sont associées.
 
-Deux types d’opérateurs sont disponibles :
+### Deux types d’opérateurs sont disponibles :
 
 • Les opérateurs unaires qui ne travaillent que sur un seul opérande.
 

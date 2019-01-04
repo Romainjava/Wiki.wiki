@@ -1,11 +1,10 @@
 Les structures de contrôle permettent de modifier l’ordre d’exécution des instructions dans
 votre code. Deux types de structures sont disponibles :
-
-### • Les structures de décision : elles aiguilleront l’exécution du code en fonction des
-valeurs que pourra prendre une expression de test.
-### • Les structures de boucle : elles feront exécuter une portion de code un
-certain nombre de fois, jusqu’à ce qu’une condition soit remplie ou tant qu’une
-condition est remplie.
+** • Les structures de décision : elles aiguilleront l’exécution du code en fonction des**
+**valeurs que pourra prendre une expression de test.**
+**• Les structures de boucle : elles feront exécuter une portion de code un**
+**certain nombre de fois, jusqu’à ce qu’une condition soit remplie ou tant qu’une**
+**condition est remplie.**
 
 ## 1. Structures de décision
 Deux solutions sont possibles.

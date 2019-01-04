@@ -43,3 +43,32 @@ est équivalente à la ligne de code :
 ```JAVA
 ++i;
 ```
+
+# Les opérateurs unaires
+
+Opérateur
+Action
+```JAVA
+- Valeur négative
+~ Complément à un
+++ Incrémentation
+-- Décrémentation
+! Négation
+```
+
+L’opérateur ! n’est utilisable que sur des variables de type boolean ou sur des expressions produisant un type boolean
+(comparaison).
+
+# Les opérateurs d’affectation
+Le seul opérateur disponible dans cette catégorie est l’opérateur =. Il permet d’affecter à
+une variable une valeur. Le même opérateur est utilisé quel que soit le type de la variable
+(numérique, chaîne de caractères...).
+Cet opérateur peut être combiné avec un opérateur arithmétique, logique ou binaire.
+La syntaxe suivante :
+```JAVA
+x+=2;
+```
+est équivalente à :
+```JAVA
+x=x+2;
+```

@@ -5,8 +5,10 @@ de leur usage.
 • of : retourne une instance de la classe initialisée avec les différentes valeurs
 passées comme paramètres.
 
-``` LocalDate noel;
-noel=LocalDate.of(2014, 12,25); ```
+```JAVA
+LocalDate noel;
+noel=LocalDate.of(2014, 12,25); 
+```
 
 • from : conversion entre les différents types. En cas de conversion vers un type
 moins complet, il y a perte d’informations.

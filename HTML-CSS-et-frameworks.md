@@ -11,5 +11,5 @@ Terminologie
 Une grille est découpée en rangées (appelées row, parce que tout est en anglais) et colonnes (col) :
 
 Une grille est composée de rangées et de colonnes
-<a href= "http://prntscr.com/m3pqfb">Bootstrap</a>
 ```
+<a href= "http://prntscr.com/m3pqfb">Bootstrap</a>

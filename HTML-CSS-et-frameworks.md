@@ -1,4 +1,5 @@
-Notes:
+### Notes:
+
 Faire attention aux balises qui importe des fonctions css par défaut, à ne pas se faire piegé.
 Remember the container row of the cv html when the header was blocking my **col** and **row** because from default he have 
 ```HTML

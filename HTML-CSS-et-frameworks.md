@@ -1,3 +1,11 @@
+Notes:
+Faire attention aux balises qui importe des fonctions css par défaut, à ne pas se faire piegé.
+Remember the container row of the cv html when the header was blocking my **col **and **row** because from default he have 
+```HTML
+header{
+display:block;
+}
+```
 ### Les liens utiles:
 https://www.youtube.com/watch?v=2H602-zG62w
 

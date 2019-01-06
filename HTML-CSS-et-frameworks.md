@@ -6,3 +6,12 @@ https://css-tricks.com/snippets/css/complete-guide-grid/
 https://developer.mozilla.org/fr/docs/Web/CSS/grid
 
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/#flexbox-background
+
+Terminologie
+Une grille est découpée en rangées (appelées row, parce que tout est en anglais) et colonnes (col) :
+
+Une grille est composée de rangées et de colonnes
+
+```
+http://prntscr.com/m3pqfb
+```

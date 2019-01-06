@@ -13,4 +13,4 @@ Une grille est découpée en rangées (appelées row, parce que tout est en angl
 Une grille est composée de rangées et de colonnes
 
 
-<img src = "http://prntscr.com/m3pqfb"
+<img src = "http://prntscr.com/m3pqfb">

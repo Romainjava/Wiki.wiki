@@ -7,7 +7,7 @@ header{
 display:block;
 }
 ```
-### Padding margin et autre:
+### padding margin et autre:
 margin marge exterieur
 padding marge interieur
 

@@ -70,7 +70,7 @@ On à commencé comme cela
 	/*
 	 * fonction qui me permet de parametrer une taille 
          *de tableau grace à l'argument int taille
-	 * et de remplir avec des entiers aleatoires
+	 * et de remplir avec des entiers aleatoires dans le main
 	 */
 	public static int[] randomMath(int taille) {  //2eme version
 		int tab[] = new int[taille];

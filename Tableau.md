@@ -1,4 +1,6 @@
 ### Example effectué en cours: 
+On à commencé comme cela
+
 ```JAVA
 		public static void main(String[] args) {
 		int[] tab; //declaration
@@ -15,6 +17,8 @@
 			System.out.println(tab[i]); // le ; dit "fin d'instruction 
 		} 
 ```
+
+### ensuite nous avons procédés comme ceci
 
 
 ```JAVA
@@ -43,4 +47,44 @@
 
 ```
 
+### puis pour finir comme cela
 
+```JAVA
+/*
+ * fonction qui me permet d'afficher les crochets et les virgules
+ */
+	public static void affichage(int tab[]) { //2eme version
+		System.out.print("[");
+		for (int i = 0; i < tab.length; i++) {
+			if(i != 0) {
+			System.out.print(", ");
+			}
+			System.out.print(tab[i]);
+		}
+		System.out.print("]");
+		System.out.println();
+	}
+	
+	
+	/*
+	 * fonction qui me permet de parametrer une taille de tableau grace à l'argument int taille
+	 * et de remplir avec des entiers aleatoires
+	 */
+	public static int[] randomMath(int taille) {  //2eme version
+		int tab[] = new int[taille];
+		for (int i = 0; i < tab.length; i++) {
+			tab[i] = (int)(Math.random()*1000);
+		}
+		return tab;
+	}
+
+              public static void main(String[] args) {
+
+                         affichage(randomMath(5));
+			// je passe en argument (int taille) le nombre de 5
+
+	}
+
+}
+
+```

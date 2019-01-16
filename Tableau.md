@@ -1,12 +1,12 @@
-### Example effectué en cours: 
-On à commencé comme cela
+### Exemple effectué en cours: 
+On a commencé comme cela
 
 ```JAVA
 		public static void main(String[] args) {
 		int[] tab; //declaration
 		tab = new int[5]; //instanciation
 		tab[0] = 2; 
-// [0] est l'index(position) et 2 est la valeur attribué à cette case
+// [0] est l'index(position) et 2 est la valeur attribuée à cette case
 
 
 		System.out.println(tab[0] +"ceci sera supprimé"); 
@@ -51,8 +51,9 @@ On à commencé comme cela
 ### puis pour finir comme cela
 
 ```JAVA
-/*
+/**
  * fonction qui me permet d'afficher les crochets et les virgules
+ * @param tab
  */
 	public static void affichage(int tab[]) { //2eme version
 		System.out.print("[");
@@ -67,10 +68,11 @@ On à commencé comme cela
 	}
 	
 	
-	/*
-	 * fonction qui me permet de parametrer une taille 
-         *de tableau grace à l'argument int taille
-	 * et de remplir avec des entiers aleatoires dans le main
+	/**
+	 * fonction qui me permet de parametrer une taille de tableau grace à l'argument int taille
+	 * et de remplir avec des entiers aleatoires
+	 * @param taille
+	 * @return
 	 */
 	public static int[] randomMath(int taille) {  //2eme version
 		int tab[] = new int[taille];

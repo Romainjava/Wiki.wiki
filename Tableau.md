@@ -5,7 +5,8 @@ On à commencé comme cela
 		public static void main(String[] args) {
 		int[] tab; //declaration
 		tab = new int[5]; //instanciation
-		tab[0] = 2; // [0] est l'index(position) et 2 est la valeur attribué à cette case
+		tab[0] = 2; 
+// [0] est l'index(position) et 2 est la valeur attribué à cette case
 
 
 		System.out.println(tab[0] +"ceci sera supprimé"); 
@@ -67,7 +68,8 @@ On à commencé comme cela
 	
 	
 	/*
-	 * fonction qui me permet de parametrer une taille de tableau grace à l'argument int taille
+	 * fonction qui me permet de parametrer une taille 
+         *de tableau grace à l'argument int taille
 	 * et de remplir avec des entiers aleatoires
 	 */
 	public static int[] randomMath(int taille) {  //2eme version

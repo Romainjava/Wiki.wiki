@@ -19,7 +19,7 @@ On à commencé comme cela
 		} 
 ```
 
-### ensuite nous avons procédés comme ceci
+### ensuite nous avons repris et procédés comme ceci en incluant des fonctions
 
 
 ```JAVA

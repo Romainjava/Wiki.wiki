@@ -17,5 +17,30 @@
 ```
 
 
+```JAVA
+ public static void affichage(int tab[]) { //1er version
+		for (int i = 0; i < tab.length; i++) {
+			System.out.println(tab[i]);
+		}
+	}
+	
+	public static int[] randomMath() {  //1er version
+		int tab[] = new int[5];
+		for (int i = 0; i < tab.length; i++) {
+			tab[i] = (int)(Math.random()*1000);
+		}
+		return tab;
+	} 
+
+
+	public static void main(String[] args) {
+			int[] tabTest= randomMath(5); 1er version  
+                       //fonction qui a un retour = on stock dans une variable
+
+			affichage(tabTest); lié au 1er essai  
+                      //fonction sans retour + en argument tabTest
+
+
+```
 
 

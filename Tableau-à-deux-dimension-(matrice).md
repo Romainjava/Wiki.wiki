@@ -20,15 +20,15 @@ public class ExoMatrice {
 		for (int i = 0; i < ligne; i++) {
 			for (int j = 0; j < colonne; j++) {
 
-				//tab[i][j] += nbAlea(aleaMax); 1er façon procédés
+		//tab[i][j] += nbAlea(aleaMax); 1er façon procédés
 
-				tab[i][j] += (int)(Math.random()*aleaMax);
-				//ma deuxieme façon qui me permet de supprimer la fonction supperflu qui est "nombre alea"
+		tab[i][j] += (int)(Math.random()*aleaMax);
+		//ma deuxieme façon qui me permet de supprimer la fonction supperflu qui est "nombre alea"
 
-				/*System.out.println("i = "+ i + " j = "+ j);
-				System.out.println("table de i"  + Arrays.toString(tab[i]));
-				System.out.println("element i j " + tab[i][j]); */
-				// les syso sont la pour detailler tour par tour leurs valeurs
+		/*System.out.println("i = "+ i + " j = "+ j);
+		System.out.println("table de i"  + Arrays.toString(tab[i]));
+		System.out.println("element i j " + tab[i][j]); */
+		// les syso sont la pour detailler tour par tour leurs valeurs
 			}
 
 		}

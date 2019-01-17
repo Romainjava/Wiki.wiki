@@ -69,7 +69,8 @@ On a commencé comme cela
 	
 	
 	/**
-	 * fonction qui me permet de parametrer une taille de tableau grace à l'argument int taille
+	 * fonction qui me permet de parametrer une taille de tableau grace à l'argument
+         *int taille
 	 * et de remplir avec des entiers aleatoires
 	 * @param taille
 	 * @return

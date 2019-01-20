@@ -21,7 +21,11 @@ Les différents lien de renseignements
 
              https://www.grafikart.fr/tutoriels/sass-installation-1101
 
--En vidéo: https://www.youtube.com/watch?v=MOstrhqpIsI (11 vidéos disponible)
+-En vidéo: 
+
+https://www.youtube.com/watch?v=MOstrhqpIsI 
+
+(11 vidéos disponible)
 
 Autres informations à prendre en compte pour Ruby Sass:
 

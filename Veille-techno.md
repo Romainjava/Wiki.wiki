@@ -24,9 +24,11 @@ Les différents lien de renseignements
 -En vidéo: https://www.youtube.com/watch?v=MOstrhqpIsI (11 vidéos disponible)
 
 Autres informations à prendre en compte pour Ruby Sass:
+
             https://sass-lang.com/ruby-sass
 
-Pour Compass, malheuresement la librairie est voué à disparaitre, ceci n'est plus supporté 
+Pour Compass, malheuresement la librairie est voué à disparaitre, ceci n'est plus supporté
+ 
              https://github.com/Compass/compass
 
 

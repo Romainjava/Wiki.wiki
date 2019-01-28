@@ -132,7 +132,10 @@ Un document ne peut pas avoir plus d'un seul élément <main> sans attribut hidd
 
 Ce contenu doit être unique dans le document, excluant tout contenu qui est répété sur plusieurs documents comme des barres latérales, liens de navigation, informations relative au droit d'auteur, logo du site, et champs de recherche (sauf, bien entendu, si la fonctionnalité principale du document est un champ de recherche). <main> ne contribue pas au plan du document. 
 ```CSS
-Autrement dit, à la différence d'éléments tels que <body>, les niveaux de titre comme la balise <h2> etc. <main> n'affecte pas la structure même de la page, c'est un élément purement informatif.
+Autrement dit, à la différence d'éléments tels que <body>,
+les niveaux de titre comme la balise <h2> etc. 
+<main> n'affecte pas la structure même de la page, 
+c'est un élément purement informatif.
 ```
 Ce contenu doit être unique dans le document, excluant tout contenu qui est répété sur plusieurs documents comme des barres latérales, liens de navigation, informations relative au droit d'auteur, logo du site, et champs de recherche (sauf, bien entendu, si la fonctionnalité principale du document est un champ de recherche).
 

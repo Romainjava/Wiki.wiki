@@ -10,6 +10,11 @@ Une balise paragraph qui va à la ligne car c'est un "block" à différencié du
 
 * balise span:
 Cela permet de cibler un élément et être précis pour tag un mot et pouvoir le rappeler dans le CSS
+```HTML
+A <span> element used to color a part of a text:
+
+<p>My mother has <span style="color:blue">blue</span> eyes.</p>
+```
 
 * balise des liens:
 On peut ajouter des attributs comme le title="titre de la page" pour un meilleur réferencement 

@@ -59,6 +59,21 @@ Exemple
 ```HTML
 <button>Click me</button>
 ```
+Petit rappel:
+* div id="tuile":
+Il est unique sur une page html
+* div class="Regis Bleu Petit":
+On utilise sur des choses qu'on peut ré-utilisable, tout leurs interêts est sur le fait de classifi
+```CSS
+EXEMPLE:
+<div id="carre" class="taille couleur" </div>
+et coté CSS
+.taille {
+witdh: 100%
+}
+.couleur {
+Color: blue
+}
 
 
 

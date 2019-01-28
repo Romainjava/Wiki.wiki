@@ -93,5 +93,33 @@ Il faut imaginer un arbre généalogique
 
 [Description html](https://camo.githubusercontent.com/8629a11fef7b8bac62dcec9c6ec89644d47d25ad/68747470733a2f2f6d3564657369676e73747564696f2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30312f48544d4c355f776562736974655f7374727563747572652e6a7067)
 
+```CSS
+Les balises à connaitre :
+header
+
+<header> != <head> Le haut de page
+nav
+
+Barre de navigation
+section
+
+il peut en avoir plusieurs
+article
+
+Contenu dans une section.
+aside
+
+Elements qui se situe sur le coté
+footer
+
+En bas de page, contient les données relatives au droit d'auteur
+```
+
+Sources :
+
+    MDN Mozilla : https://developer.mozilla.org/fr/docs/Web/HTML/Element
+    W3school : https://www.w3schools.com/html/default.asp
+
+
 
 

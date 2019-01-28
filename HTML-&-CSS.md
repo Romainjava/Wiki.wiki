@@ -1,0 +1,29 @@
+# Régle à respecter en HTML & CSS:
+
+Suivre la hiéarchie des balises html pour un meilleur réferencement:
+
+* balise h1:
+Une seule par page ### !important
+
+* balise p:
+Une balise paragraph qui va à la ligne car c'est un "block" à différencié du "inline"
+
+* balise span:
+Cela permet de cibler un élément et être précis pour tag un mot et pouvoir le rappeler dans le CSS
+
+* balise des liens:
+On peut ajouter des attributs comme le title="titre de la page" pour un meilleur réferencement 
+le alt="description de l'image" permet de transmettre des informations par exemple pour un non-voyant
+
+* Chemin absolue:
+C'est le lien qui fonctionne partout et doit être accessible tout le temps
+
+* Chemin relatif 
+La cible (page.html) va être cherchée par le navigateur à partir de la page html ou de la feuille de style qu'il interprète, dans le sous-répertoire "dossier".
+```HTML
+exemple : ./dossier/page.html
+
+./
+```
+
+

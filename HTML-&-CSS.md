@@ -40,5 +40,20 @@ Il suffira alors de faire un lien vers cet ancre :
 
 <a href="#dernieres-nouvelles">Les dernières nouvelles</a>
 ```
+* Balise image:
+Pour le réf il faut attribuer leurs taille directement dans le lien
+```CSS
+Example
+<img src="w3schools.jpg" alt="W3Schools.com" width="104" height="142">
+```
+### background image permet de faire un arrière plan et écrire par dessus, la centrer.
+
+* Balise button
+On peut y mettre un lien et le transformer avec un style button, on peut faire un "on Click" et s'en servir comme un vrai button
+Exemple 
+```HTML
+<button>Click me</button>
+```
+
 
 

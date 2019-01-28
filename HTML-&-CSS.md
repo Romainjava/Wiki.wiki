@@ -19,6 +19,7 @@ le alt="description de l'image" permet de transmettre des informations par exemp
 C'est le lien qui fonctionne partout et doit être accessible tout le temps
 ```HTML
 exemple: Dans notre exemple, le fichier page.html sera recherché directement à partir de la racine du domaine : http://www.mondomaine.fr/dossier/page.html.
+```
 
 * Chemin relatif 
 La cible (page.html) va être cherchée par le navigateur à partir de la page html ou de la feuille de style qu'il interprète, dans le sous-répertoire "dossier".

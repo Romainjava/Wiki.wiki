@@ -27,4 +27,4 @@ La propriété flex est une propriété raccourcie qui définit la capacité d'u
 **String:**
 
 le `.equals` est différent du `==` ; `equals` vérifie l'intégralité du contenu de la variable alors que le `==`
-verifie l'adresse mémoire
+verifie l'adresse mémoire ou les `int`

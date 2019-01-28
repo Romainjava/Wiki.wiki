@@ -30,5 +30,15 @@ exemple : ./dossier/page.html
 
 ./
 ```
+* Les Ancres:
+permet de descendre ou remonter à un endroit cibler par une "id" grâce à une Ancre
+Exemple:
+```HTML
+<div id="dernieres-nouvelles">...</div>
+
+Il suffira alors de faire un lien vers cet ancre :
+
+<a href="#dernieres-nouvelles">Les dernières nouvelles</a>
+```
 
 

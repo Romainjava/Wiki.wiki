@@ -18,7 +18,9 @@ le alt="description de l'image" permet de transmettre des informations par exemp
 * Chemin absolue:
 C'est le lien qui fonctionne partout et doit être accessible tout le temps
 ```HTML
-exemple: Dans notre exemple, le fichier page.html sera recherché directement à partir de la racine du domaine : http://www.mondomaine.fr/dossier/page.html.
+exemple: Dans notre exemple, le fichier page.html
+sera recherché directement à partir de la racine du domaine : 
+http://www.mondomaine.fr/dossier/page.html.
 ```
 
 * Chemin relatif 

@@ -36,7 +36,7 @@
         System.out.println(" Il en a trouvé " + i +" essais");
         }
     }
-    ```
+```
 
 Voici les commentaires de l'ancien code obsolète:
 

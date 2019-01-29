@@ -1,5 +1,4 @@
 ```JAVA
-
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Scanner;
@@ -130,14 +129,14 @@ public class Shifumi {
 			System.out.println("Veuillez saisir Feuille ou Pierre ou Ciseau");
 			String utilisateur = sc.nextLine().toLowerCase();
 			if(verif(utilisateur)){
-				//les () de verif pointe  mon parametre "choix" dans la fonction verif et je la remplace par la fonction "utilisateur" en argument
+//les () de verif pointe  mon parametre "choix" dans la fonction verif et je la remplace par la fonction "utilisateur" en argument
 				essai--;
 				String jeu = ordi.get(essai); //ceci me permet d'utiliser l'index de mon ArrayList
 
-				/*String jeu = ordi.get(essai-1)
-				 * j'avais mis -1 car mon essai étais aprés comparaison 
-				 * et que je vérifier pas avec un if
-				 */
+/*String jeu = ordi.get(essai-1)
+				 j'avais mis -1 car mon essai étais aprés comparaison  et que je vérifier pas avec un if */
+
+
 
 				comparaison(jeu, utilisateur); //je place en argument mon var jeu qui correspond à l'ArrayList et l'entrée utilisateur
 				System.out.println("L'ordi avait choisi " + ordi.get(essai));

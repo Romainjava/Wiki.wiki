@@ -1,4 +1,5 @@
 ```JAVA
+
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Scanner;
@@ -129,10 +130,10 @@ public class Shifumi {
 			System.out.println("Veuillez saisir Feuille ou Pierre ou Ciseau");
 			String utilisateur = sc.nextLine().toLowerCase();
 			if(verif(utilisateur)){
-			//les () de verif pointe  mon parametre "choix" dans la fonction verif et je la remplace par la fonction "utilisateur" en argument
+				//les () de verif pointe  mon parametre "choix" dans la fonction verif et je la remplace par la fonction "utilisateur" en argument
 				essai--;
 				String jeu = ordi.get(essai); //ceci me permet d'utiliser l'index de mon ArrayList
-				
+
 				/*String jeu = ordi.get(essai-1)
 				 * j'avais mis -1 car mon essai étais aprés comparaison 
 				 * et que je vérifier pas avec un if
@@ -140,7 +141,7 @@ public class Shifumi {
 
 				comparaison(jeu, utilisateur); //je place en argument mon var jeu qui correspond à l'ArrayList et l'entrée utilisateur
 				System.out.println("L'ordi avait choisi " + ordi.get(essai));
-												//ordi. "get" me permet de pointé un index et en parametre j'ai mis celui de essai
+				//ordi. "get" me permet de pointé un index et en parametre j'ai mis celui de essai
 			}
 			else {
 				System.out.println("Vous avez saisi une mauvaise entrée");
@@ -156,14 +157,14 @@ public class Shifumi {
 		else {
 			System.out.println("Euh non");
 		}
-	//	return (reponse =="oui"); fonction boolean qui me permet de faire pareil que la fonction récursive
-	// Il m'aurait fallu changer la fonction en boolean pour return oui = true ou toutes autres reponse = false	
+		//	return (reponse =="oui"); fonction boolean qui me permet de faire pareil que la fonction récursive
+		// Il m'aurait fallu changer la fonction en boolean pour return oui = true ou toutes autres reponse = false	
 		sc.close();
 	}
-	
+
 	public static void main(String[] args) {
 		partie();
-		
+
 	}
 
 }

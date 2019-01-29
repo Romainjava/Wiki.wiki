@@ -3,7 +3,7 @@
 Suivre la hiéarchie des balises html pour un meilleur réferencement:
 
 * balise h1:
-Une seule par page ### !important
+Une seule par page ** !important**
 
 * balise p:
 Une balise paragraph qui va à la ligne car c'est un "block" à différencié du "inline"

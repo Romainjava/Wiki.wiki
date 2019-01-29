@@ -1,5 +1,8 @@
 ### Exercice réalisé en cours:
 
+Petit logo représentant les matrices
+![Matrice](https://cdn.discordapp.com/attachments/527860097788149761/539721964009422848/wikiromain.png)
+
 ```JAVA
 import java.util.Arrays;
 

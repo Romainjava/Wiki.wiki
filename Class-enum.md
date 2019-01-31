@@ -33,7 +33,7 @@ Vous constatez aussi qu'il n'y a pas de déclaration de portée, ni de type : le
 
 EN RÉSUMÉ:
 
-*   Une énumération est une classe contenant une liste de sous-objets.
+* Une énumération est une classe contenant une liste de sous-objets.
 
 *     Une énumération se construit grâce au mot clé enum.
 

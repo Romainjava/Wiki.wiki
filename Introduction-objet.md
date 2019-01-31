@@ -23,7 +23,7 @@ public class Voiture {
 	public String getMarque() {
 		return marque;
 	}
-	private void setMarque(String marque) {
+	private void setMarque(String marque) { //on a mis en private pour l'exemple
 		this.marque = marque;
 	}
 	public int getPorte() {

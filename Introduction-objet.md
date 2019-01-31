@@ -105,6 +105,8 @@ public class MainClass{
 		//System.out.println(Arrays.toString(parking));
 		
 		//for:each pour afficher un tableau d'objet
+                //Il prend un type (en l'occurence l'objet Voiture)
+                //On lui assigne un nom et on le fait itéré sur parking[]
 		for(Voiture voiture : parking) {
 			voiture.affiche();
 			

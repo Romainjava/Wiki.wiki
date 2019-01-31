@@ -49,7 +49,9 @@ Main de l'exo Voiture:
 public class MainClass{
 	
 	static Scanner sc = new Scanner(System.in);
-	
+
+	//Ma methode aura comme type de retour l'objet Voiture
+        //saisieVoiture correspond au return "maVoiture"
 	public  static Voiture saisieVoiture() {
 		
 		System.out.println("Indiquez la marque");

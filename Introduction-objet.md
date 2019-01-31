@@ -101,6 +101,9 @@ public class MainClass{
 		//Creation d'un tableau d'objet
 		Voiture[] parking = new Voiture[usEnt];
 		
+                //ma boucle qui itére sur l'entrée utilisateur
+                // et qui ajoute dans mon objet parking saisie voiture
+                // qui est le nombre d'objet qui sera crée
 		for (int i = 0; i < usEnt; i++) {
 			parking[i] = saisieVoiture();
 		}

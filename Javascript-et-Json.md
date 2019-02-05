@@ -6,7 +6,7 @@ en JSON on va parcourir un tableau avec une `key`
 
 Notabéné: Une `key` = `une  valeur`
 
-**ex ** `titre` est la `key` et en `valeur` il a `titre1`
+Ex: `titre` est la `key` et en `valeur` il a `titre1`
 
 ```JS
 let films = [

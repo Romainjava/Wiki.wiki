@@ -3,6 +3,7 @@
 Petit comparatif entre Javascript et Json:
 En javascript un tableau nous allons le parcourir avec un `index` alors que
 en JSON on va parcourir un tableau avec une `key`
+
 Notabéné: Une `key` = `une  valeur`
 
 ```JS

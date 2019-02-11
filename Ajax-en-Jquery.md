@@ -128,4 +128,22 @@ $.when(ajax1(), ajax2(), ajax3()).done(function (unFilm, acteur, video) {
 
 
 });
+```
+
+Simple requête ajax simplifié
+
+```JS
+function filtreListe() {
+  $.ajax({
+    url: "https://api.themoviedb.org/3/genre/movie/list",
+    method: 'GET',
+    data: {
+      api_key: "ttttterezdzd exemple bidon",
+      language: "fr-FR"
+    },
+    success: function (filtres) {
+    ICI LES REQUETES A FAIRE
+    }
+  });
+};
 

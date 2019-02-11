@@ -44,6 +44,12 @@ Pour Compass, malheuresement la librairie est voué à disparaitre, ceci n'est p
 
 ### Eric et Ruben Materialize: https://materializecss.com/
 
+### Kévin et Romain les api et les requêtes AJAX: https://openclassrooms.com/fr/courses/3449001-utilisez-des-api-rest-dans-vos-projets-web/3449008-quest-ce-quune-api
+
+https://github.com/Romainjava/Wiki/wiki/Ajax-en-Jquery
+
+
+
 
 
 

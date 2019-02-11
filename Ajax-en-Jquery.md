@@ -58,7 +58,7 @@ success: function(result){
 Rendre les requêtes synchrones et permettre de communiqué entre elle que quand le chargement est effectué:
 
 ```JS
-/Une fonction qui return une requête ajax entiere donc qui return les data de success et donnée tierce
+//Une fonction qui return une requête ajax entiere donc qui return les data de success et donnée tierce
 function ajax1() {
     return $.ajax({
         url: urlused,

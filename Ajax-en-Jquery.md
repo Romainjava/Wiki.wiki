@@ -58,7 +58,7 @@ success: function(result){
 Rendre les requêtes synchrones et permettre de communiqué entre elle que quand le chargement est effectué:
 
 ```JS
-
+/Une fonction qui return une requête ajax entiere donc qui return les data de success et donnée tierce
 function ajax1() {
     return $.ajax({
         url: urlused,
@@ -84,6 +84,11 @@ return $.ajax({
     }
 });
 };
+//ceci me permet d'attendre que le code soit charger pour envoyé le code
+//une fonction qui s'occupe de l'affichage grâce à .when  
+//Quand les fonction qui contiennent les requêtes ajax sont effectué,
+// le .done effectue la fonction d'affichage
+//Les requêtes ajax renvoie un tableau de 3 elements, les DATA sont en index0 d'ou les args[0] dans la fonction
 $.when(ajax1(), ajax2(), ajax3()).done(function (unFilm, acteur, video) { 
 
 //affichage unFilm[0]

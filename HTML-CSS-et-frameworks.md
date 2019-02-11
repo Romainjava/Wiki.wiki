@@ -35,7 +35,8 @@ et colonnes (col) :
 Une grille est composée de rangées et de colonnes
 voir lien "Bootstrap"
 ```
-<a href= "http://prntscr.com/m3pqfb">Bootstrap</a>
+![Grille](https://prnt.sc/m3pqfb)
+
 
 https://openclassrooms.com/fr/courses/1885491-prenez-en-main-bootstrap/1886111-une-grille
 

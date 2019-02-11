@@ -7,7 +7,7 @@ AJAX is a technique for accessing web servers from a web page.
 AJAX stands for Asynchronous JavaScript And XML.
 
 ```JS
-let apiKey = 'bbad9d275376358a8c117caf83f0cba0';
+let apiKey = 'qgzdigqd clé bidon exemple de clé'
 let urlused='https://api.themoviedb.org/3/discover/movie?api_key='+ apiKey+"&language=fr-FR";
 let root = 'https://image.tmdb.org/t/p/w200'; //taille = w200
 

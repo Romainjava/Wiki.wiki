@@ -108,19 +108,6 @@ $.when(ajax1(), ajax2(), ajax3()).done(function (unFilm, acteur, video) {
         }
        
     });
-       
-  
-
-    //bouton pour page 1
-    bouton.className="boutonp1"
-    bouton.href=`index.html`;
-    bouton.onclick="";
-    bouton.textContent="Home";
-
-    lien.href=`index.html`;
-    lien.onclick="";
-
-
         //container de l'iframe
        divIframe.className ='trailer';
        divdediv.className ='theDiv';
@@ -133,9 +120,7 @@ $.when(ajax1(), ajax2(), ajax3()).done(function (unFilm, acteur, video) {
         trailer.src = "https://www.youtube.com/embed/" + video[0].results[0].key;
         divIframe.appendChild(trailer);
         divdediv.appendChild(divIframe);
-        
 
-       
 
 });
 

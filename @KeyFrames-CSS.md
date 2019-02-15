@@ -79,6 +79,6 @@ Pour un effet vraiment fluide vous pouvez structurer le code  comme ceci:
 
 Pour toutes autres information aller voir le site :
 
-[@KEYFRAMES](https://css-tricks.com/snippets/css/keyframe-animation-syntax/)
+[@KeyFrames](https://css-tricks.com/snippets/css/keyframe-animation-syntax/)
 
 

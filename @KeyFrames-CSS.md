@@ -59,3 +59,23 @@ Ou jouer avec l'opacity comme ceci
 }
 ```
 
+Pour un effet vraiment fluide vous pouvez structurer le code  comme ceci:
+(Il faut que l'element qui commence soit le même que la fin)
+
+```CSS
+@keyframes pulse {
+    0%, 100%{
+        color: white;
+    }50%{
+        color: black;
+    }
+}
+
+.titre {
+    animation: pulse 3s infinite;
+    color: white;
+}
+```
+
+
+

@@ -34,11 +34,11 @@ le `.equals` est différent du `==` ; `equals` vérifie l'intégralité du conte
 verifie l'adresse mémoire ou les `int`
 
 
-CSS truc à retenir:
+**CSS truc à retenir:**
 
 line-height: de l'espace entre les lignes en colonnes
 
-astuce ruben:
+**astuce ruben:**
  ```CSS
 pour centrer correctement
 width: 50%;

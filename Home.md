@@ -32,3 +32,48 @@ La propriété flex est une propriété raccourcie qui définit la capacité d'u
 
 le `.equals` est différent du `==` ; `equals` vérifie l'intégralité du contenu de la variable alors que le `==`
 verifie l'adresse mémoire ou les `int`
+
+
+CSS truc à retenir:
+
+line-height: de l'espace entre les lignes en colonnes
+
+astuce ruben:
+ ```CSS
+pour centrer correctement
+width: 50%;
+margin; auto
+deja les bloc prennent une autre dimension
+apres ducou flex-end
+ou float: left , right
+sa place les element au extremité
+```
+
+faire des ronds en css et permettre des logos en absolute et les ronds en relative
+
+```CSS
+.circle {
+    background: #222326;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: relative;
+    margin-left: 20px;
+   
+}
+.circle:hover i {
+    color:#1DB954;
+}
+.circle i {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    font-size: 25px;
+
+/* 
+apres le rond en position: relative , le logo en position absolute
+et t'as plus qu'à régler, cela permet à l'absolut, sinon le relative c'est body */
+
+```
+
+

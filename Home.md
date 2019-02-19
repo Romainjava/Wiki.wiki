@@ -79,7 +79,7 @@ et t'as plus qu'à régler, cela permet à l'absolut, sinon le relative c'est bo
 **Mettre une opacity** sur un background sans affecter les enfants de la section/div/autres... (merci KEVAIN)
 
 ```CSS
-background:rgba(255, 255, 255,0.7)
+background:rgba(255, 255, 255,0.7);
 /* 255 255 255 represente la couleur blanche */
 /* 0.7 represente l'opacité et elle est de 0(invisible) à 1(valeur par défault) */
 ```

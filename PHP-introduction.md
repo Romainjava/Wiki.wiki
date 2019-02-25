@@ -50,7 +50,7 @@ Pour cela, ouvrez`index.php`(puisque c'est lui qui contiendra le lien) et insér
 > Comme vous le voyez, le`&`dans le code a été remplacé par`&amp`;dans le lien. Ça n'a rien à voir avec PHP : simplement, en HTML, on demande à ce que les`&`soient écrits`&amp;`dans le code source. Si vous ne le faites pas, le code ne passera pas la validation W3C.
 
 
-Ce lien appelle la pagebonjour.phpet lui envoie deux paramètres :
+Ce lien appelle la page`bonjour.php`et lui envoie deux paramètres :
 
 `nom : Dupont ;`
 

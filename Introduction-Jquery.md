@@ -1,3 +1,4 @@
+**JQUERY**
 ```JS
 $(function () { //le $ permet de lancer le document que quand il est ready
 
@@ -67,4 +68,15 @@ $("h1").addClass("blue"); //ajoute une classe en jquery par défault en css blue
 </body>
 
 </html>
+```
+
+**CSS**
+
+```CSS
+.red{
+    background-color: red;
+}
+.blue {
+    background-color: blue;
+}
 ```

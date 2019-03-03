@@ -29,3 +29,42 @@ $("h1").addClass("blue"); //ajoute une classe en jquery par défault en css blue
 
 });
 ```
+
+**INDEX HTML:**
+
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>Tel un abricot</h1>
+        <section>
+            <ul>
+
+                <li>poire</li>
+                <li>fraise</li>
+                <li>pomme</li>
+            </ul>
+            <input id="input">
+            <button id="melon">Ajouter</button>
+            <button id="color">Couleur</button>
+
+        </section>
+    </main>
+
+    <script src="js/jq.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+```

@@ -31,3 +31,43 @@ let films = [
     }
 ];
 ```
+
+
+UPDATE SEMAINE JSON AVRIL
+
+```JS
+//fetch = tu cible
+//response = tu recupere une reponse puis tu la traite avec .json
+//
+
+//test de la requête fonctionne
+/* fetch("client.json")
+    .then(Response => Response.json())
+    .then(data => console.log(data));
+ */
+
+/**
+ * function qui prend en parametre mon url et une function nommé callback avec un parametre qui contient les informations data
+ * je traite le cas d'erreur
+ * @param {*} url 
+ * @param {*} callback 
+ */
+function request(url, callback) {
+    fetch(url || "")
+        .then(response => {
+            if (response.ok) {
+                return response.json();
+            }
+
+        })
+        .then(data => {
+            callback && callback(data);
+        })
+}
+
+//j'envoie une information qui est mon client.json et je le recupére avec la data qui est contenu dans callback
+//si j'utilise l'option fléché => le "this" devient l'objet window est plus le click
+request("client.json", function (d) {
+    console.log(d.client[0].nom);
+})
+```

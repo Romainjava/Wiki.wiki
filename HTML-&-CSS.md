@@ -1,5 +1,15 @@
 # Régle à respecter en HTML & CSS:
 
+faire un ratio sur le HTML cela permet de passer du ratio 16px pour 1rem (ratio em) à 1rem = 10px grâce 
+au 62.5%
+```css
+html {
+font: 62.5% 'Roboto',
+sans-serif;
+}
+```
+
+
 Suivre la hiéarchie des balises html pour un meilleur réferencement:
 
 * balise h1:

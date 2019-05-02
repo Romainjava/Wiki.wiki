@@ -71,3 +71,62 @@ request("client.json", function (d) {
     console.log(d.client[0].nom);
 })
 ```
+
+EVOLUTION DU CODE POUR SE RAPPROCHER DE L AJAX JQUERY
+
+```JS
+* @param {*} url 
+ * @param {*} complete 
+ */
+function request(datas) {
+    fetch(datas.url || "")
+        .then(response => {
+            if (response.ok) {
+                return response.json();
+            }
+
+        })
+        .then(result => {
+            datas.complete && datas.complete(result);
+        })
+}
+
+
+let object = {
+    url: "client.json",
+    complete: function (r) {
+        r.client.forEach(element => {
+            console.log(element.nom)
+        });
+    }
+}
+
+
+request(object);
+```
+
+POUR FINIR AVEC
+```JS
+function request(datas) {
+    fetch(datas.url || "")
+        .then(response => {
+            if (response.ok) {
+                return response.json();
+            }
+
+        })
+        .then(result => {
+            datas.complete && datas.complete(result);
+        })
+}
+
+
+request({
+    url: "client.json",
+    complete: function (r) {
+        r.client.forEach(element => {
+            console.log(element.nom)
+        });
+    }
+});
+```

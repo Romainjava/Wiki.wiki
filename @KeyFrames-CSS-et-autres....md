@@ -1,3 +1,47 @@
+### bouton thomas rodes
+
+
+```css
+.btn {
+  position: relative;
+  margin: 10px;
+  border: 1px solid rebeccapurple;
+  padding: 10px;
+  min-width: 100px;
+  border-radius: 3px;
+  font: 1em arial, sans-serif;
+  color: white;
+  background: rebeccapurple;
+  cursor: pointer;
+  overflow: hidden;
+}
+.btn::before,
+.btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 50%;
+  background: black;
+  opacity: .2;
+  transition: all ease-in .2s;
+}
+.btn::before {
+  left: -50%;
+}
+.btn::after {
+  right: -50%;
+}
+.btn:hover::before {
+  left: 50%;
+}
+.btn:hover::after {
+  right: 50%;
+}
+```
+
+
+
 Ici pour l'intégration de keyframe en css voici l'exemple un peu de quelques effets possible:
 
 ici je fais switch mon titre de plusieurs couleurs :+1: 

@@ -32,3 +32,63 @@ calcul = (float(nbr1) + float(nbr2) + float(nbr3)) / 3
 moyenne = round(calcul*2)/2
 print("Voici votre moyenne " + str(moyenne))
 ```
+
+## Écrire un programme qui saisit une somme d'argent (on se limitera à 10 e) et qui détermine comment la constituer avec des pièces de 2; 1; 0,5; 0,2; 0,1; 0,05; 0,02 et 0,01 e... en utilisant le moins de pièces possibles !
+```Python
+def DIV(argent,piece):
+    return argent//piece
+
+def MOD(argent,piece):
+    return argent%piece
+        
+
+n=float(input("entrez une somme d'argent")) #8.53
+n=n*100 #pour pouvoir convertir en centimes
+#piece de 2€
+p=DIV(n,200) #4 pieces de 2euros donc 8€
+print("il y'a ",int(p)," de pieces de 2€")
+#reste de la division apres avoir enlever les pieces de 2€
+n=MOD(n,200) #n = 53centimes
+
+#piece de 1€
+p=DIV(n,100)#p = 0
+print("il y a ",int(p)," de piece de 1€")
+#il reste a calculer
+n=MOD(n,100) #n = 53 centimes
+
+ #piece de 0.5€
+p=DIV(n,50)#p = 1
+print("il y a ",int(p)," de piece de 0.5€")
+#il reste a calculer
+n=MOD(n,50) #n = 3 centimes = 0.03 €
+
+ #piece de 0.2€
+p=DIV(n,20)#p = 0
+print("il y a ",int(p)," de piece de 0.2€")
+#il reste a calculer
+n=MOD(n,20) #n = 3 centimes
+
+ #piece de 0.1€
+p=DIV(n,10)#p = 0
+print("il y a ",int(p)," de piece de 0.1€")
+#il reste a calculer
+n=MOD(n,10) #n = 3 centimes
+
+ #piece de 0.05€
+p=DIV(n,5)#p = 0
+print("il y a ",int(p)," de piece de 0.05€")
+#il reste a calculer
+n=MOD(n,5) #n = 3 centimes
+
+#piece de 0.02€
+p=DIV(n,2)#p = 1
+print("il y a ",int(p)," de piece de 0.02€")
+#il reste a calculer
+n=MOD(n,2) #n = 1 centimes
+
+ #piece de 0.01€
+p = round(n,0)
+print("il y a ",int(p)," de piece de 0.01€")
+#il reste a calculer
+n=MOD(n,1) #n = 0 centimes
+```

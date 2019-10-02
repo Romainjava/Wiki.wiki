@@ -92,3 +92,24 @@ print("il y a ",int(p)," de piece de 0.01€")
 #il reste a calculer
 n=MOD(n,1) #n = 0 centimes
 ```
+
+## Concevoir un algorithme qui saisit une chaîne de caractères uniquement
+composées de 1 et de 0, considérée comme l'écriture d'un nombre en base 2,
+et qui donne l'écriture décimale de ce nombre.
+
+```Python
+chaine = "11010010"
+longueur = len(chaine)
+chaine_inverse=""
+indice = 0
+calcul=0
+for i in range(longueur):
+    indice = longueur - i -1
+    chaine_inverse += chaine[indice]
+    
+
+for i in range(longueur):
+    print("valeur de i ",i)
+    calcul += int(chaine_inverse[i]) *2**i
+    print("valeur de la somme ",calcul)
+```

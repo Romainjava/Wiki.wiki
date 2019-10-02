@@ -22,3 +22,13 @@ for i in range(longueur): #Inversion d'une chaine de caractère
     
 print(chaine_inverse)
 ```
+
+## Calculer au demi point suppérieur
+```
+nbr1 = input("Veuillez saisir la 1er moyenne")
+nbr2 = input("Veuillez saisir la 2eme moyenne")
+nbr3 = input("Veuillez saisir la 3eme moyenne")
+calcul = (float(nbr1) + float(nbr2) + float(nbr3)) / 3
+moyenne = round(calcul*2)/2
+print("Voici votre moyenne " + str(moyenne))
+```

@@ -24,7 +24,7 @@ print(chaine_inverse)
 ```
 
 ## Calculer au demi point suppérieur
-```
+```Python
 nbr1 = input("Veuillez saisir la 1er moyenne")
 nbr2 = input("Veuillez saisir la 2eme moyenne")
 nbr3 = input("Veuillez saisir la 3eme moyenne")

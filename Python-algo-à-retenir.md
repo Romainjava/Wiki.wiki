@@ -113,3 +113,38 @@ for i in range(longueur):
     calcul += int(chaine_inverse[i]) *2**i
     print("valeur de la somme ",calcul)
 ```
+
+## Conversion en chiffre Romain
+
+```Python
+un = "I"
+cinq = "V"
+dix = "X"
+cinquante = "L"
+cent = "C"
+result = ""
+for nbr in range(101):    
+    dizaine = nbr//10
+    unite = nbr - dizaine *10
+    # Unité de 0 jusqu'à 9
+    if unite < 4 :
+        result = un*unite
+    elif unite == 4:
+        result = un + cinq
+    elif unite < 9 :
+        result = cinq + un * (unite-5)
+    elif unite == 9:
+        result = un + dix        
+    #les dizaines
+    if dizaine < 4 :
+        result = dix * dizaine + result
+    elif dizaine == 4:
+        result = dix + cinquante + result
+    elif dizaine < 9:
+        result = cinquante + (dix * (dizaine - 5)) + result
+    elif dizaine == 9:
+        result = dix + cent + result
+    elif dizaine == 10:
+        result = cent
+    print(nbr,result)
+```

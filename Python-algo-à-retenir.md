@@ -148,3 +148,57 @@ for nbr in range(101):
         result = cent
     print(nbr,result)
 ```
+## Matrice tableau
+
+```Python
+"""
+Matrice
+Réaliser un algorithme qui permet de saisir une matrice. 
+
+L'algorithme doit dans un premier lieu demander le nombre de ligne et le nombre de colonne.
+
+Puis il demande la saisie pour chaque élément de la matrice.
+
+Enfin il affiche la matrice.
+"""
+nb_ligne = int(input("Saisir le nombre de ligne"))
+nb_colonne = int(input("Saisir le nombre de colonne"))
+matrice = []
+
+for i in range(nb_ligne):
+    print("début de la boucle i:",i,"matrice", matrice)
+    tab = []
+    for j in range(nb_colonne):
+        tab.append(int(input("entrez une valeur en entier")))
+      #  print("j:",j, "tab", tab)
+     #   input()
+    matrice.append(tab)
+    #print("fin de la boucle i:",i, "mtrice", matrice)
+   # input()
+    
+for ligne in matrice:
+    print(ligne)
+
+
+algo: matrice
+role: utilisateur saisie le nombre de ligne et de colonne et doit les remplir
+variable:
+nb_ligne:entier
+nb_colonne:entier
+matrice: tableau à vide
+tab: tableau à vide
+
+DEBUT
+    POUR i DE 0 à nb_ligne FAIRE
+        tab<-[]
+        POUR J DE 0 à nb_colonne FAIRE
+            tab.étendre(entier(saisir("entrez une valeur en entier")))
+        FIN POUR
+        matrice.étendre(tab)
+    FIN POUR
+    
+    POUR ligne PARCOURANT matrice FAIRE
+        afficher(ligne)
+    FIN POUR
+FIN
+```

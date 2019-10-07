@@ -202,3 +202,24 @@ DEBUT
     FIN POUR
 FIN
 ```
+## tri à bulle
+```Python
+"""
+Faire une recherche sur le tri à bulle, comprendre ce que fais cet algorithme.
+
+Réaliser une trace sur l'application du tri à bulle sur le tableau suivant : 
+    
+"""
+tab = [100,57,86,39,92,34]
+long = len(tab)
+for i in range(long):
+    print("etape i",i)
+    for j in range(0, long-i-1):
+        print("etape j",j, long-i-1)
+        print("je test",tab[j],">", tab[j+1])
+        if tab[j] > tab[j+1] :
+            tab[j], tab[j+1] = tab[j+1], tab[j]
+            print("je permute",tab[j], tab[j+1])
+        print("voici tab",tab)
+        input()
+```

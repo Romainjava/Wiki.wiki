@@ -223,3 +223,21 @@ for i in range(long):
         print("voici tab",tab)
         input()
 ```
+### Exercice 4 : Repérage des tokens dans une chaîne de caractères
+```Python
+sep = "*;:'."
+chaine = "Le printemps;est pour bientôt mais : il faut attendre l’hiver"
+def indexOfStep(chaine,sep):
+    indice = 0
+    valeur = -1
+    while indice < len(chaine):        
+        for lettre in sep:
+            if valeur == -1:
+                #astuce pour pas être out du tableau car le for fini toujours ses tours contrairement au while
+                if chaine[indice] == lettre:
+                    valeur = indice
+                    indice = len(chaine)   
+        indice += 1        
+    return valeur   
+print(indexOfStep(chaine,sep))
+```
